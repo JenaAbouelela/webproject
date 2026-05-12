@@ -1,0 +1,31 @@
+[
+    {
+        "name": "California Roll",
+        "price": "$12",
+        "description": "Crab, avocado, cucumber"
+    },
+
+    {
+        "name": "Dragon Roll",
+        "price": "$18",
+        "description": "Eel, avocado, cucumber"
+    },
+
+    {
+        "name": "Salmon Nigiri",
+        "price": "$15",
+        "description": "Fresh salmon over rice"
+    },
+
+    {
+        "name": "Tuna Sashimi",
+        "price": "$20",
+        "description": "Fresh sliced tuna"
+    },
+
+    {
+        "name": "Shrimp Tempura Roll",
+        "price": "$16",
+        "description": "Shrimp tempura with special sauce"
+    }
+]

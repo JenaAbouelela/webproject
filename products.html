@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Menu</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Navigation -->
+    <nav>
+
+        <h1 class="logo">Sakura Sushi</h1>
+
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="products.html">Menu</a></li>
+            <li><a href="contact.html">Contact</a></li>
+            <li><a href="about.html">About</a></li>
+        </ul>
+
+    </nav>
+
+    <section>
+
+        <h2>Our Sushi Menu</h2>
+
+        <!-- Table -->
+        <table border="1">
+
+            <tr>
+                <th>Sushi</th>
+                <th>Price</th>
+                <th>Description</th>
+            </tr>
+
+            <tr>
+                <td>California Roll</td>
+                <td>$12</td>
+                <td>Crab, avocado, cucumber</td>
+            </tr>
+
+            <tr>
+                <td>Salmon Nigiri</td>
+                <td>$15</td>
+                <td>Fresh salmon over rice</td>
+            </tr>
+
+            <tr>
+                <td>Dragon Roll</td>
+                <td>$18</td>
+                <td>Eel, avocado, cucumber</td>
+            </tr>
+
+            <tr>
+                <td>Tuna Sashimi</td>
+                <td>$20</td>
+                <td>Fresh sliced tuna</td>
+            </tr>
+
+        </table>
+
+        <br><br>
+
+        <!-- Products Loaded From JSON -->
+        <div id="products-container"></div>
+
+    </section>
+
+    <script src="script.js"></script>
+
+</body>
+</html>

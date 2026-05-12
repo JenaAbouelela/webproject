@@ -1,0 +1,17 @@
+{
+  "products": [
+
+    {
+      "id": 1,
+      "name": "California Roll",
+      "price": 12
+    },
+
+    {
+      "id": 2,
+      "name": "Dragon Roll",
+      "price": 18
+    }
+
+  ]
+}
